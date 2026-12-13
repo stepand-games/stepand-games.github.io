@@ -1,0 +1,20 @@
+# Локальные материалы до утверждения для публикации
+/docs/local/
+/docs/legal/emilias-little-kitchen/en/third-party-notices.md
+/docs/legal/emilias-little-kitchen/ru/third-party-notices.md
+
+# Локальный артефакт GitHub Pages
+/_site/
+
+# Временные файлы, логи и локальные переменные окружения
+*.tmp
+*.log
+.env
+.env.*
+!.env.example
+
+# Локальные настройки редакторов и кэши Python
+.vscode/
+.idea/
+__pycache__/
+.pytest_cache/
